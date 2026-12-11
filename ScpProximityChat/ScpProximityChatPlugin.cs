@@ -12,7 +12,7 @@ public class ScpProximityChatPlugin : Plugin<Config>
     public override string Name => "ScpProximityChat - LABAPI Port";
     public override string Author => "KadavaSmile";
     public override Version Version => new(0, 1);
-    public override Version RequiredApiVersion => LabApi.Features.LabApiProperties.CurrentVersion;
+    public override Version RequiredApiVersion { get; } = LabApi.Features.LabApiProperties.CurrentVersion;
     public override LoadPriority Priority => LoadPriority.Lowest;
     public ScpProximityChatHandler Handlers => new();
 
