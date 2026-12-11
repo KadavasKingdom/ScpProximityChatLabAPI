@@ -29,7 +29,8 @@
 	<!-- DLL References -->
 	<ItemGroup>
 		<Reference Include="Assembly-CSharp" Publicize="true" Private="false" />
-		<Reference Include="Assembly-CSharp-firstpass" Private="false" />
+		<Reference Include="Northwood.SCPSL" Publicize="true" Private="false" />
+		<Reference Include="NorthwoodLib" Publicize="true" Private="false" />
 		<Reference Include="Mirror" Publicize="true" Private="false" />
 		<Reference Include="Mirror.Components" Private="false" />
 		<Reference Include="Pooling">
